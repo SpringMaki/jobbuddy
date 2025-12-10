@@ -1,0 +1,128 @@
+/* 全体の背景 */
+body {
+  margin: 0;
+  background: #fffce8;
+  /* 薄いレモン色 */
+  font-family: "Arial", sans-serif;
+  color: #333;
+}
+
+/* 全体コンテナ */
+.container {
+  max-width: 500px;
+  margin: 40px auto;
+  padding: 28px;
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.08);
+}
+
+/* タイトル */
+.title {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.title-main {
+  display: block;
+  font-size: 28px;
+  font-weight: bold;
+  color: #4da6ff;
+  /* 水色 */
+}
+
+.title-sub {
+  display: block;
+  font-size: 18px;
+  color: #f1c40f;
+  /* レモン色 */
+  margin-top: 4px;
+}
+
+/* 入力エリア */
+input {
+  width: 68%;
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  margin-right: 6px;
+}
+
+/* 追加ボタン */
+button {
+  padding: 10px 14px;
+  border: none;
+  border-radius: 10px;
+  background-color: #4da6ff;
+  /* 水色 */
+  color: white;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+button:hover {
+  opacity: 0.85;
+}
+
+/* 小さいトグルボタン */
+button.mini {
+  margin-left: 8px;
+  padding: 4px 10px;
+  font-size: 11px;
+  background-color: #f1c40f;
+  /* レモン色 */
+  color: #333;
+  border-radius: 8px;
+}
+
+/* 見出し */
+h2 {
+  margin-top: 26px;
+  font-size: 18px;
+  color: #333;
+}
+
+/* リスト */
+ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 10px;
+}
+
+li {
+  background: #f7fbff;
+  /* ごく薄い水色 */
+  margin-bottom: 8px;
+  padding: 10px 14px;
+  border-radius: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* 右側のボタン群 */
+.right {
+  display: flex;
+  gap: 8px;
+}
+
+/* ❌ ボタン */
+.right button:first-child {
+  background-color: #ddd;
+  color: #333;
+}
+
+/* 面接へ */
+.right button:nth-child(2) {
+  background-color: #4da6ff;
+}
+
+/* 内定ボタン */
+.right button:nth-child(3) {
+  background-color: #f1c40f;
+  color: #333;
+}
+
+/* 入社ボタン */
+.right button:nth-child(4) {
+  background-color:
