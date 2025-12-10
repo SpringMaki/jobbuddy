@@ -15,10 +15,10 @@ function App() {
   const [openJoined, setOpenJoined] = useState(false);
 
   const loadData = async () => {
-    const a = await axios.get("http://127.0.0.1:8000/applied");
-    const i = await axios.get("http://127.0.0.1:8000/interview");
-    const o = await axios.get("http://127.0.0.1:8000/offer");
-    const j = await axios.get("http://127.0.0.1:8000/joined");
+    const a = await axios.get("https://jobbuddy-2g8f.onrender.com/applied");
+    const i = await axios.get("https://jobbuddy-2g8f.onrender.com/interview");
+    const o = await axios.get("https://jobbuddy-2g8f.onrender.com/offer");
+    const j = await axios.get("https://jobbuddy-2g8f.onrender.com/joined");
 
     setApplied(a.data.companies);
     setInterview(i.data.companies);
@@ -32,43 +32,43 @@ function App() {
 
   const addCompany = async () => {
     if (!input.trim()) return;
-    await axios.post("http://127.0.0.1:8000/applied", { name: input });
+    await axios.post("https://jobbuddy-2g8f.onrender.com/applied", { name: input });
     setInput("");
     loadData();
   };
 
   const deleteCompany = async (name) => {
-    await axios.delete(`http://127.0.0.1:8000/applied/${name}`);
+    await axios.delete(`https://jobbuddy-2g8f.onrender.com/applied/${name}`);
     loadData();
   };
 
   const promoteCompany = async (name) => {
-    await axios.post(`http://127.0.0.1:8000/promote/${name}`);
+    await axios.post(`https://jobbuddy-2g8f.onrender.com/promote/${name}`);
     loadData();
   };
 
   const rejectCompany = async (name) => {
-    await axios.post(`http://127.0.0.1:8000/reject/${name}`);
+    await axios.post(`https://jobbuddy-2g8f.onrender.com/reject/${name}`);
     loadData();
   };
 
   const offerCompany = async (name) => {
-    await axios.post(`http://127.0.0.1:8000/offer/${name}`);
+    await axios.post(`https://jobbuddy-2g8f.onrender.com/offer/${name}`);
     loadData();
   };
 
   const joinCompany = async (name) => {
-    await axios.post(`http://127.0.0.1:8000/join/${name}`);
+    await axios.post(`https://jobbuddy-2g8f.onrender.com/join/${name}`);
     loadData();
   };
 
   const removeOffer = async (name) => {
-    await axios.delete(`http://127.0.0.1:8000/offer/${name}`);
+    await axios.delete(`https://jobbuddy-2g8f.onrender.com/offer/${name}`);
     loadData();
   };
 
   const removeJoined = async (name) => {
-    await axios.delete(`http://127.0.0.1:8000/joined/${name}`);
+    await axios.delete(`https://jobbuddy-2g8f.onrender.com/joined/${name}`);
     loadData();
   };
 
